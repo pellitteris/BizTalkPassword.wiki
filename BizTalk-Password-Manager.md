@@ -1,6 +1,6 @@
 This little tool allows you to set BizTalk send ports and receive locations passwords. You can use it to create automated scripts during deployment operations.
 
-It is just an example that currently manages the adapter FILE, FTP, POP3 and WCF *. Of course you can access the source code in order to manage other kind of adapters.
+It is just an example that currently manages the adapter FILE, FTP, SFTP, POP3 and WCF *. Of course you can access the source code in order to manage other kind of adapters.
 
 Example:
 
